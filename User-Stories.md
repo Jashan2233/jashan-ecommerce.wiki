@@ -44,8 +44,8 @@ View all Reviews
 
 ### SHOPPING CART
 * As a logged in user, the user's shopping cart should persist on each page with number of items in cart displayed with cart logo.
-1. If cart is clicked, user will be redirected to their updated cart
-2.Shopping cart shows all products that I added to the cart
-3.Each product can be removed from the basket using  a delete button
-4.Total price will be calculated and displayed 
-5. Checkout modal (no payment implemented!!!)
+* 1. If cart is clicked, user will be redirected to their updated cart
+* 2.Shopping cart shows all products that I added to the cart
+* 3.Each product can be removed from the basket using  a delete button
+* 4.Total price will be calculated and displayed 
+* 5. Checkout modal (no payment implemented!!!)
