@@ -9,7 +9,7 @@
 
 ## Products
 ## Create a Product
-* As a logged in user, I am able to see all products from other shops, and also add prodcuts to my shop
+* As a logged in user, I am able to see all products from other shops, and also add products to my shop
 * Product contains:
 1. Name
 2. Description
