@@ -11,12 +11,12 @@ Categories will also be added in near future, for better User experience, the us
 ## Create Shop
 * As logged in user, I can create a shop to sell all my products and I can add my products.
 * Shop contains a Name, Description
-1. After logging in, creating a Shop user is redirected to that shop
+* After logging in, creating a Shop user is redirected to that shop
 
 ### SHOPPING CART
 * As a logged in user, the user's shopping cart should persist on each page with number of items in cart displayed with cart logo.
-* 1. If cart is clicked, user will be redirected to their updated cart
-* 2.Shopping cart shows all products that I added to the cart
-* 3.Each product can be removed from the basket using  a delete button
-* 4.Total price will be calculated and displayed 
-* 5. Checkout modal (no payment implemented!!!)
+*  If cart is clicked, user will be redirected to their updated cart
+*  Shopping cart shows all products that I added to the cart
+*  Each product can be removed from the basket using  a delete button
+*  Total price will be calculated and displayed 
+*  Checkout modal (no payment implemented!!!)
