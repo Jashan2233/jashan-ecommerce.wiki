@@ -32,3 +32,20 @@ View all Reviews
 
 ## Add Review 
 * As logged in user, I am able to go to a product and leave a review there, if not already reviewed + not owner of product.
+
+## Update Review
+* As a logged in user and creator of the review, user's review will have an update button on the review.
+* When update button is clicked, the popup modal form will open with previous review information already populated.## 
+
+## Delete a Review
+* As a logged in user and creator of the review, user's review will have an delete button on the review
+* When the delete button is clicked, a confirmation popup modal will open that will have a confirm button
+
+
+### SHOPPING CART
+* As a logged in user, the user's shopping cart should persist on each page with number of items in cart displayed with cart logo.
+1. If cart is clicked, user will be redirected to their updated cart
+2.Shopping cart shows all products that I added to the cart
+3.Each product can be removed from the basket using  a delete button
+4.Total price will be calculated and displayed 
+5. Checkout modal (no payment implemented!!!)
