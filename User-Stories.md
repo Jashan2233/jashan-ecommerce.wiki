@@ -1,6 +1,10 @@
  User Stories
 
 ## Products
+
+## View All Products
+* I can see all products and product details, without being logged in.
+
 ## Create a Product
 * As a logged in user, I am able to see all products from other shops, and also add products to my shop
 * Product contains:
@@ -33,12 +37,3 @@ View all Reviews
 ## Delete a Review
 * As a logged in user and creator of the review, user's review will have an delete button on the review
 * When the delete button is clicked, a confirmation popup modal will open that will have a confirm button
-
-
-### SHOPPING CART
-* As a logged in user, the user's shopping cart should persist on each page with number of items in cart displayed with cart logo.
-* 1. If cart is clicked, user will be redirected to their updated cart
-* 2.Shopping cart shows all products that I added to the cart
-* 3.Each product can be removed from the basket using  a delete button
-* 4.Total price will be calculated and displayed 
-* 5. Checkout modal (no payment implemented!!!)
