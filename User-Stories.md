@@ -1,12 +1,5 @@
  User Stories
 
-### Shop
-
-## Create Shop
-* As logged in user, I can create a shop to sell all my products.
-* Shop contains a Name, Description
-1. After logging in, creating a Shop user is redirected to that shop
-
 ## Products
 ## Create a Product
 * As a logged in user, I am able to see all products from other shops, and also add products to my shop
